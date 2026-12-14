@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Admin\Videos\TheComplexExpeditionVR_Standalone_Alpha3j\src\proxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Admin\Videos\TheComplexExpeditionVR_Standalone_Alpha3j\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <MASM Include="C:\Users\Admin\Videos\TheComplexExpeditionVR_Standalone_Alpha3j\src\forward.asm" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Admin\Videos\TheComplexExpeditionVR_Standalone_Alpha3j\src\proxy.def">
+      <Filter>Source Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{D7450C82-5255-3687-845C-E7C4955132EF}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

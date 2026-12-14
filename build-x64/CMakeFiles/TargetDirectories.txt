@@ -1,0 +1,3 @@
+C:/Users/Admin/Videos/TheComplexExpeditionVR_Standalone_Alpha3j/build-x64/CMakeFiles/complex_proxy.dir
+C:/Users/Admin/Videos/TheComplexExpeditionVR_Standalone_Alpha3j/build-x64/CMakeFiles/ALL_BUILD.dir
+C:/Users/Admin/Videos/TheComplexExpeditionVR_Standalone_Alpha3j/build-x64/CMakeFiles/ZERO_CHECK.dir

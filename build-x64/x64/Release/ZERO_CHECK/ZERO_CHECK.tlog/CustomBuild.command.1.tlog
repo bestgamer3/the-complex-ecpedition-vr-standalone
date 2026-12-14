@@ -1,0 +1,10 @@
+^C:\USERS\ADMIN\VIDEOS\THECOMPLEXEXPEDITIONVR_STANDALONE_ALPHA3J\BUILD-X64\CMAKEFILES\53C1724BB0D01DDA24B4E5135FAC1985\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Admin/Videos/TheComplexExpeditionVR_Standalone_Alpha3j -BC:/Users/Admin/Videos/TheComplexExpeditionVR_Standalone_Alpha3j/build-x64 --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Admin/Videos/TheComplexExpeditionVR_Standalone_Alpha3j/build-x64/ComplexVRStandalone.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

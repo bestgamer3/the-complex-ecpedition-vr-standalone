@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Admin\Videos\TheComplexExpeditionVR_Standalone_Alpha3j\build-x64\CMakeFiles\53c1724bb0d01dda24b4e5135fac1985\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{9072488B-F4DD-3BE1-8329-57A91AC65B3A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
