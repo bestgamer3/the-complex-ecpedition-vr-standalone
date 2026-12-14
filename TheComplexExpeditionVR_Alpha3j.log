@@ -1,0 +1,57 @@
+16:37:03.455 pid=15868 tid=10592 Alpha3j standalone proxy loaded, system DXGI=00007FFBE99D0000 (UEVR not used)
+16:37:03.457 pid=15868 tid=12564 VR worker started; auto=1; F8 toggles VR in any focused game window
+16:37:03.457 pid=15868 tid=12564 Waiting for compatible D3D11 Present; no game frame detected yet
+16:37:03.460 pid=15868 tid=10592 DXGI factory created hr=00000000
+16:37:03.460 pid=15868 tid=10592 Hook installed: vtable=00007FFBE9A8DFF0 slot=10
+16:37:03.460 pid=15868 tid=10592 Hook installed: vtable=00007FFBE9A8DFF0 slot=15
+16:37:04.367 pid=15868 tid=10592 CreateSwapChainForHwnd hr=00000000
+16:37:04.367 pid=15868 tid=10592 Swap chain created object=000001FCF86B5920
+16:37:04.367 pid=15868 tid=10592 Hook installed: vtable=00007FFBE9A8EB38 slot=8
+16:37:04.367 pid=15868 tid=10592 Hook installed: vtable=00007FFBE9A8EB38 slot=22
+16:37:04.403 pid=15868 tid=368 First Present hook reached; GetDesc=00000000 HWND=0000000000300400 reported=2160x1200 format=24
+16:37:04.403 pid=15868 tid=368 D3D11 game swap chain detected HWND=0000000000300400 client=2160x1200; automatic startup armed
+16:37:06.882 pid=15868 tid=12564 Automatic VR start attempt 1/3 (trigger=frames Present=3)
+16:37:06.884 pid=15868 tid=12564 Calling VR_InitInternal2 (worker thread)
+16:37:07.123 pid=15868 tid=12564 Eye 0 projection L=-0.96493 R=0.71526 T=-1.11093 B=0.88950
+16:37:07.123 pid=15868 tid=12564 Eye 1 projection L=-0.71526 R=0.96493 T=-1.11093 B=0.88950
+16:37:07.123 pid=15868 tid=12564 Runtime eye offsets X=(-0.0294,0.0294) meters; measured IPD=58.84 mm
+16:37:07.124 pid=15868 tid=12564 DXGI factory created hr=00000000
+16:37:07.124 pid=15868 tid=12564 OpenVR ready: recommended eye=1644x1960 adapter index=0 HMDconnected=1
+16:37:07.125 pid=15868 tid=12564 Stereo submission=captured eye-pair pose, no repeated stale frame submits; pose association is best-effort at Present
+16:37:07.125 pid=15868 tid=12564 Exact-build UE stereo projection vtable hook installed; waiting for eye calls
+16:37:07.125 pid=15868 tid=12564 Common centered source tangents X=1.37677 Y=1.52974; fixed reserve and independent view scale
+16:37:07.125 pid=15868 tid=12564 View scale=1.200 center-ray magnification=0.833 source reserve=1.350; F2 zoom out, F3 zoom in, Home optical
+16:37:07.125 pid=15868 tid=12564 Eye 0 effective scene angular span H/V=89.83/99.99 deg (not physical headset FOV)
+16:37:07.125 pid=15868 tid=12564 Eye 1 effective scene angular span H/V=89.83/99.99 deg (not physical headset FOV)
+16:37:07.125 pid=15868 tid=12564 Exact-build UE stereo view offset hook installed; awaiting confirmed stereo and compositor poses
+16:37:07.125 pid=15868 tid=12564 Independent view scale, stereo baseline scale=0.00 (F9 shared center, F10 full, PgUp/PgDn +/- .25)
+16:37:07.125 pid=15868 tid=12564 Controllers enabled=1, move=view-relative WASD (local messages), right stick 45 degree native snap; F11 toggles
+16:37:07.125 pid=15868 tid=12564 Interact right button=1 key=E; down cycles standing/crouching/crawling; Ctrl tap=100 ms long=850 ms; physical crouch=1 drop=0.28/0.16 m; F5 calibrates upright, F1 syncs standing
+16:37:07.125 pid=15868 tid=12564 Camera mode=experimental native render view; Portal Alpha7b no-extra-filter pose guard; both eyes latch one sample
+16:37:07.127 pid=15868 tid=12564 Head look path=UE stereo render camera; visible cursor allowed=1; source FOV reserve=1.350
+16:37:07.127 pid=15868 tid=12564 Mode=UE native SBS requested (F6 confirm after checking game level) eye=1080x1200; head mouse X=8.00 Y=8.00; common projection, adjustable constant view scale
+16:37:07.127 pid=15868 tid=12564 OpenVR initialized; waiting for capture bridge (Present=8)
+16:37:07.153 pid=15868 tid=368 Capture bridge ready 2160x1200 DXGI format=24 (source=24)
+16:37:07.157 pid=15868 tid=10592 Common centered UE projection eye=0 scale=1.350 original H/V=100.00/83.58 deg source H/V=108.02/113.65 deg sx=0.72634 sy=0.65370 cx=0.00000 cy=0.00000
+16:37:07.158 pid=15868 tid=10592 Common centered UE projection eye=1 scale=1.350 original H/V=100.00/83.58 deg source H/V=108.02/113.65 deg sx=0.72634 sy=0.65370 cx=0.00000 cy=0.00000
+16:37:07.201 pid=15868 tid=12564 Eye receiver ready source=2160x1200 format=24 output=1080x1200 per eye RGBA8
+16:37:07.201 pid=15868 tid=12564 Inspect desktop or F12 screenshot, then F6 only if TWO complete views are visible; not a split mono picture
+16:37:07.202 pid=15868 tid=12564 First receiver frame ready; original 10-bit path supported
+16:37:07.636 pid=15868 tid=12564 F6 native SBS user confirmation=1
+16:37:07.650 pid=15868 tid=10592 Native view applied eye=0 pitch=-6.75 yaw=-66.16 roll=0.10 eye offset=(0.000,0.000,0.000) worldScale=100.00
+16:37:07.651 pid=15868 tid=10592 View pair=1 pose=2 epoch=4 center=(370.000,-523.000,667.000) angles=(-6.75,-66.16,0.10) units/m=100.00 separation=0.0000 UE units L=(0.0000,0.0000,0.0000) R=(0.0000,0.0000,0.0000)
+16:37:07.651 pid=15868 tid=10592 Native view applied eye=1 pitch=-6.75 yaw=-66.16 roll=0.10 eye offset=(0.000,0.000,0.000) worldScale=100.00
+16:37:07.676 pid=15868 tid=12564 Receiver projection mode=shared centered source native eye mask=3; shared view-scale tangent mapping
+16:37:07.724 pid=15868 tid=12564 First SBS Submit L=0 R=0
+16:37:07.725 pid=15868 tid=12564 First successful SBS Submit L=0 R=0
+16:37:07.733 pid=15868 tid=12564 Render pose: capture=13 pair=1 sample=2 pose-age=94 ms capture-age=78 ms angle-to-latest=1.28 deg submitted=1 skipped=0 errors=0
+16:37:07.733 pid=15868 tid=12564 Projection diagnostic: source reserve=1.350 view scale=1.200 magnification=0.833 native active=1 eye mask=3 calls L=17 R=17 rejected=0 source=2160x1200 receiver mode=4
+16:37:07.733 pid=15868 tid=12564 Native head enabled=1 accepted=5 rejected=0 view calls=6 eye mask=3; no extra prediction or smoothing
+16:37:07.733 pid=15868 tid=12564 Present=26 captured=14 skipped=2 wait=0 L=0 R=0 HMDvalid=1 pos=(-1.128,0.920,1.936) rotrow0=(-0.458,-0.108,0.883)
+16:37:07.734 pid=15868 tid=12564 Controller input active; center sticks and release B to arm
+16:37:07.734 pid=15868 tid=12564 Controller role=1 device=3 thumbstick axis=0
+16:37:07.735 pid=15868 tid=12564 Controller role=1 state valid=1
+16:37:07.735 pid=15868 tid=12564 Controller role=2 device=4 thumbstick axis=0
+16:37:07.735 pid=15868 tid=12564 Controller role=2 state valid=1
+16:37:07.735 pid=15868 tid=12564 Controller L valid=1 axis=(0.000,0.000) R valid=1 axis=(0.000,0.000) buttons=0 B=0 keys=0 events=0 snaps=0 view-relative yaw=-0.2; stance manual=standing assumed=standing known=1 physical=0 height=0.922 baseline=0.000
+16:37:08.140 pid=15868 tid=12564 Physical crouch baseline calibrated 0.921 m

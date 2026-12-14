@@ -1,0 +1,35 @@
+Source: user-supplied PortalRTXVR_Alpha7b_InstallerFix(2).zip.
+Base: TheComplexExpeditionVR_Standalone_Alpha3b_HeadTracking_FOV_Source.zip.
+
+Portal RTX component                  Adaptation in Alpha 3c
+source/steady_head.h                  Copied unchanged to src/portal_reference/steady_head.h;
+                                      used by NativeHeadPose with a cosine helper.
+source/camera_orientation.h          World-up game heading + headset rotation;
+                                      adapted coordinate basis in src/native_head.h.
+source/pose6.h / source/pole_tracking.h
+                                      Matrix orientation and equivalent rotations at
+                                      vertical, adapted rather than copied; no translation.
+source/compositor_cycle.h             Single OpenVR worker and shared head sample for eye
+                                      pair; no additional filter/prediction. Actual
+                                      capture is still asynchronous, not a verified
+                                      same-pose render/submit cycle.
+source/stereo_math.h                  Eye-local offset projected through head camera
+                                      basis with UE right-axis sign and world scale.
+source/proxy.c get_eye_projection     Both asymmetric frusta, shared full coverage;
+                                      adapted to native UE projection plus raster aspect.
+PortalRTXVR.ini HeadTracking          CompositorSync=1, RotationGainPercent=100,
+                                      HeadPredictionMs=0, RejectPoseSpikes=1;
+                                      native mode follows these ideas. No Source
+                                      console commands, offsets, hooks or DLLs reused.
+
+The native Unreal hook is new and experimental, not copied from Portal.
+No Portal executable, d3d9.dll or x86 OpenVR binary is included.
+
+Alpha 3g: adapted Portal source/snap_turn.h and move_mapping.h concepts:
+neutral arming, one turn per deflection, movement basis compensation.
+UE positive yaw turns right (opposite Source sign). No Source engine
+commands or offsets reused; movement uses the Complex game keyboard path.
+
+Alpha 3h retains these rendering, orientation and movement adaptations. New
+stance and interaction code is separate, with no change to the native view
+hook, projection, or receiver shader.

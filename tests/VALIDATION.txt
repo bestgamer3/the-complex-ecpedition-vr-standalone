@@ -1,0 +1,82 @@
+Alpha 3j validation (this revision)
+- Inspected frames across the supplied 1280x720, 11.23-second video. A
+  narrow-looking single-view image is visible; exact optical FOV and the
+  cause of the magnification cannot be measured from this clip alone.
+- Extracted the delivered Alpha 3i ZIP. Retained tracking/stance/controller
+  source, 10-bit capture, pose tagging and projection-hook signatures.
+- All five portable g++ C++17 -Wall -Wextra -Werror tests passed. New
+  projection tests verify independent source reserve and receiver scaling,
+  source ray t mapping to physical tangent t/scale for both asymmetric eyes,
+  no sampling outside either half, shared-view mode, three raster sizes,
+  scale bounds and identical neutral mapping to previous build.
+- Uploaded EXE SHA256 verified: matches installer exact-build guard.
+- Artificial view scale is not physically optical-correct. Perceived
+  motion/disparity, performance, late UE camera changes, headset experience
+  and Windows DLL/installer/shader compilation remain unverified. No
+  Windows binary supplied; use BUILD_AND_INSTALL.cmd.
+
+Alpha 3i validation (historical)
+- Base: extracted delivered Alpha 3h ZIP; kept common optical projection,
+  stereo depth, head orientation and controller/stance code unchanged.
+- g++ C++17 -Wall -Wextra -Werror: all five tests passed (controller_math,
+  frame_pose, native_head, stance_math, vr_math).
+- Frame-pose test covers same pose in both eyes, immutable capture metadata,
+  invalid/stale/wrong-epoch tags, duplicate/old capture rejection, frame
+  discontinuities, physical pose unaffected by virtual snap yaw.
+- Pinned Valve SDK v2.12.14 header checked for VRTextureWithPose_t,
+  Submit_TextureWithPose, Submit_FrameDiscontinuity and Submit signature.
+- Verified added CVar names in supplied shipping EXE UTF-16LE strings:
+  r.OneFrameThreadLag, r.DefaultFeature.MotionBlur, r.DefaultFeature.LensFlare,
+  r.PostProcessing.DisableMaterials, r.LensFlareQuality. Runtime use unverified.
+- Important limitations: latest completed stereo-pair metadata at Present
+  is not an exact UE frame association; actual latency, frame consistency,
+  override acceptance and headset experience need testing. Windows DLL,
+  shader, installation and game execution untested in this Linux environment.
+  No compiled DLL is included; BUILD_AND_INSTALL.cmd builds on Windows.
+
+Alpha 3h validation (historical)
+- Extracted the delivered Alpha 3g ZIP. New code limited to controller input,
+  stance state machine, head-height detection, hotkey integration, names and
+  documentation. Capture, projection, native head and receiver algorithms
+  preserved.
+- g++ C++17 -Wall -Wextra -Werror test_stance_math: PASS. B release arming,
+  shared neutral gate, down/left/right gestures, three-state cycle, physical
+  baseline, dwell and hysteresis, invalid pose and gap handling, manual
+  precedence, Ctrl pulse sequencing, interrupted pulse and F1 recovery.
+- g++ C++17 -Wall -Wextra -Werror test_controller_math: PASS.
+- g++ C++17 -Wall -Wextra -Werror test_native_head: PASS.
+- g++ C++17 -Wall -Wextra -Werror test_vr_math: PASS.
+- External published keyboard reference: short Ctrl crouch, long Ctrl crawl;
+  exact timing and exit semantics of the current game build not verified.
+- Windows SDK/compiler, SteamVR, and game runtime unavailable. The full DLL,
+  input adapter, interaction binding, crouch animation, and live stance
+  transitions are uncompiled/untested. Portable tests are not gameplay proof.
+
+Alpha 3g validation (historical)
+- Base extracted from the delivered Alpha 3f ZIP; unchanged capture, shader,
+  common centered projection and head orientation logic apart from shared
+  snap yaw and a render timestamp used for input gating.
+- g++ C++17 test_controller_math: PASS. All movement directions, diagonals,
+  deadzone/hysteresis, neutral rearm, right/left signs, 45-degree wrapping,
+  movement basis and stereo latch on snap boundary.
+- g++ C++17 test_native_head: PASS (prior pose/axis/IPD/eye pair tests).
+- g++ C++17 test_vr_math: PASS (prior optical mapping and mouse math).
+- No Windows compiler, SDK or live SteamVR/UE runtime available. New Windows
+  input adapter and controller polling are uncompiled and untested in-game.
+- The previous validation below is historical, not new headset evidence.
+
+Alpha 3f validation
+- Analyzed user BMPs: source 1920x1080, separate eyes 1080x1200 each.
+- Mean absolute per-channel pixel error versus bilinear resizing of correct
+  source halves: left 0.158, right 0.156 (0-255 scale). Receiver splitter
+  faithfully extracts each half in the provided Alpha 3e capture.
+- Exact frustum remap tests pass for unequal asymmetric lens frusta and
+  source raster sizes 1920x1080, 2160x1200, 2880x1600, full and shared source.
+  The same physical ray maps back to the same centered camera coordinate.
+- Existing portable native head tests passed: pose rejection, orientation,
+  IPD, zero-depth, shared camera center/heading/pose latch.
+- New process-only CVar names found as UTF-16LE strings in the supplied EXE.
+  Presence is not proof the game accepts the launch overrides.
+- Windows compiler/SDK, Direct3D shader compiler and CV1 runtime unavailable.
+  Full DLL compilation, installation, UE hook execution and stereo fusion
+  have not been tested here. Do not treat portable tests as headset proof.

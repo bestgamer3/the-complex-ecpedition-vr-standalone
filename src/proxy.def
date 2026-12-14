@@ -1,0 +1,27 @@
+LIBRARY dxgi
+EXPORTS
+    CreateDXGIFactory=ProxyCreateDXGIFactory
+    CreateDXGIFactory1=ProxyCreateDXGIFactory1
+    CreateDXGIFactory2=ProxyCreateDXGIFactory2
+    DXGIGetDebugInterface1=ProxyDXGIGetDebugInterface1
+    DXGIDeclareAdapterRemovalSupport=ProxyDXGIDeclareAdapterRemovalSupport
+    ApplyCompatResolutionQuirking=Proxy_ApplyCompatResolutionQuirking
+    CompatString=Proxy_CompatString
+    CompatValue=Proxy_CompatValue
+    DXGID3D10CreateDevice=Proxy_DXGID3D10CreateDevice
+    DXGID3D10CreateLayeredDevice=Proxy_DXGID3D10CreateLayeredDevice
+    DXGID3D10ETWRundown=Proxy_DXGID3D10ETWRundown
+    DXGID3D10GetLayeredDeviceSize=Proxy_DXGID3D10GetLayeredDeviceSize
+    DXGID3D10RegisterLayers=Proxy_DXGID3D10RegisterLayers
+    DXGIDisableVBlankVirtualization=Proxy_DXGIDisableVBlankVirtualization
+    DXGIDumpJournal=Proxy_DXGIDumpJournal
+    DXGIGetDebugInterface=Proxy_DXGIGetDebugInterface
+    DXGIReportAdapterConfiguration=Proxy_DXGIReportAdapterConfiguration
+    DXGIRevertToSxS=Proxy_DXGIRevertToSxS
+    PIXBeginCapture=Proxy_PIXBeginCapture
+    PIXEndCapture=Proxy_PIXEndCapture
+    PIXGetCaptureState=Proxy_PIXGetCaptureState
+    SetAppCompatStringPointer=Proxy_SetAppCompatStringPointer
+    UpdateHMDEmulationStatus=Proxy_UpdateHMDEmulationStatus
+    OpenAdapter10=Proxy_OpenAdapter10
+    OpenAdapter10_2=Proxy_OpenAdapter10_2
